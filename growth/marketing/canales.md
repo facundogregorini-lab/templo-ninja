@@ -17,6 +17,7 @@
 | 8/10 al 15/11 | iq-desafio, iq-figuras, vel-ppm, vel-trabajo | 2.636 | 16 | 12 | 4 | 0 | — |
 | 9 al 15/11 (últimos 7 días) | todos | 0 | — | — | — | — | — |
 | 16 al 22/11 | todos | 0 | — | — | 0 | 0 | — |
+| 23 al 29/11 | todos | 0 | 0 | — | 0 | 0 | — |
 
 Por semana (conjunto principal "Vieron precios"): 8–14/10 ARS 40.491, CTR 2,00%, 75 ViewContent · 15–21/10 ARS 40.116, CTR 2,17%, 84 ViewContent · 22–27/10 ARS 28.666, CTR 2,22%, 62 ViewContent. Conjunto "Vieron precios - Reels": ARS 6.937 en total y 6 ViewContent. Costo por cuenta creada (`velocidad`): ARS 2.109 (49 cuentas en PostHog). Pagos de Meta: 0.
 
@@ -64,6 +65,7 @@ Por semana (conjunto principal "Vieron precios"): 8–14/10 ARS 40.491, CTR 2,00
 - 2026-10-27: Facundo pausa la campaña. Desde entonces, 0 gasto. "TN | Profesional | AR | Test01" también está pausada, sin gasto.
 - 2026-11-16: Growth propone reactivar con un conjunto que optimice por CompleteRegistration (MK-007), pendiente de aprobación.
 - 2026-11-23: sin cambios en la cuenta desde el 15/11 (registro de actividad vacío); las 5 campañas siguen pausadas. Growth vuelve a proponer reactivar (MK-010): opción A ARS 6.000 por día o B ARS 3.000 por día, 14 días. Pendiente de Facundo.
+- 2026-11-30: quinta semana en 0; registro de actividad vacío desde el 22/11. Growth vuelve a proponer BL-039 opción B (ARS 3.000 por día, 14 días) como MK-022. Pendiente de Facundo.
 
 ## Google Ads (cuenta 5235658460; esta rutina no ve costos)
 | Período | Anuncio (`utm_content`) | Usuarios | Practican | Ven precios | Cuentas |
@@ -79,6 +81,7 @@ Por semana (conjunto principal "Vieron precios"): 8–14/10 ARS 40.491, CTR 2,00
 | 2/11 | iq | 96 | 57 | 0 | 3 |
 | 9/11 | todos | 32 | 18 | 1 | 2 |
 | 16/11 | todos | 1 | 0 | 0 | 0 |
+| 23/11 | teclado | 3 | 0 | 0 | 0 |
 - Gasto de Google: sin dato (no informado; PostHog sin fuente de Google Ads conectada, 23/11).
 
 ## Canales no pagos
@@ -86,3 +89,4 @@ Por semana (conjunto principal "Vieron precios"): 8–14/10 ARS 40.491, CTR 2,00
 - Instagram `link_in_bio`: 10 usuarios desde el 8/10, con 1 pago.
 - Desafíos entre amigos: 2 aceptados en 30 días (link directo, al 7/10). Batallas (desde mediados de octubre): pico de 22 creadas y 15 respondidas la semana del 12/10; 0 a 2 por semana desde el 26/10; 1 creada la semana del 2/11 y 0 en las del 9 y 16/11.
 - Total de la app, semana del 16/11: 6 personas nuevas, 8 activas, 3 practican, 0 pagos (PostHog).
+- Semana del 23/11: 6 personas nuevas (Google `teclado` 3, sin UTM 2, `utm_source=chatgpt.com` 1), 8 activas, 2 practican, 0 cuentas, 0 pagos. Batallas y `pwa_opened`: 0.
