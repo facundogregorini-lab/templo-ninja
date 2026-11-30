@@ -79,3 +79,21 @@ Tipos: **directa** (lo vimos), **declarado** (lo dice la empresa), **estimación
 - **Medición:** el evento `payment_succeeded` y `pro_cta_clicked` no existen en el proyecto (taxonomía 2026-10-07). Las compras no se pueden ver en PostHog.
 ### Calidad del proceso
 - El buscador devolvió fechas de 2026 para notas de 2021 y 2023. Regla: fechar siempre con la página abierta.
+
+## 2026-11-30 · Tercera ejecución
+### Interno (PostHog, proyecto 642163)
+- Visitantes únicos por semana: 676 (5-oct), 1.080 (12-oct), 1.134 (19-oct), 384 (26-oct), 335 (2-nov), 48 (9-nov), 7 (16-nov), 7 (23-nov) · directa.
+- Por `utm_source`: `meta` 146 (26-oct) → 2 (2-nov) → 1; `google` 316 (2-nov) → 38 (9-nov) → 2-3 · directa. Inferencia: pauta cortada en Meta a fines de octubre y en Google a mediados de noviembre (sin verificar en las plataformas).
+- Muros por cinturón (desde 12-oct, por persona): 259 ven el muro de invitado, 84 se registran después, 32 ven el muro de la cuenta, 6 hacen clic en pagar · directa.
+- `payment_succeeded` sigue sin existir en la taxonomía de 30 días · directa.
+### Anuncios (Biblioteca de Meta, AR, activos)
+- "test de IQ": 99 · dominado por la página "Test My IQ" ("🧠 ¡Haz el test y descúbrelo!", USD, creados 28-29 nov). Gancho repetido: "¿Estás en el top 2%? 🧠" (IQ Masters y dos páginas con nombre de persona, TRY) · directa.
+- "mecanografía": 4, ninguno competidor (uno de "tareas de escritura online desde casa") · directa.
+- "test psicotécnico": 2 (Alkemy B2B, fundación paraguaya) · directa.
+### Precios
+- Ratatype Plus: US$49,99/año o US$9,99/mes, campo de código promocional, sin Black Friday · directa.
+- 123test: IQ gratis 10 preguntas (o 8 no verbales), profesional US$12,99, "autumn offer 70% off" sigue · directa.
+### Búsqueda (resultados de EE. UU.)
+- "test de velocidad de escritura online gratis en español": herramientas genéricas (miniwebtool, CodeItBro, Tidio, Coddy, Dozro, Typingtop), Ratatype · directa.
+- "test psicotécnico online gratis Argentina": sitios españoles de oposiciones (redopositor con 3 tests gratis, easy-quizzz), PDF de la UBA, apps · directa.
+- IndieHackers: SEO de herramientas tarda ~90 días en dar tráfico · testimonio (anecdótico).
