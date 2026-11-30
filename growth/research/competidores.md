@@ -20,6 +20,8 @@ Tráfico: estimaciones de terceros (Semrush, salvo que se indique Similarweb), a
 | EF SET (efset.org) | Alternativa · inglés | 30M+ personas desde 2016; 6.000 empresas (dato declarado). Certificado gratis con URL para CV/LinkedIn; cobertura en prensa argentina (La Gaceta) | Alta: audiencia que busca empleo | Certificado verificable como motor de adquisición |
 | psicoactiva.com | Directo · español | 371,7K visitas en 3 meses; México 24,5%, Colombia 15,9%, Argentina 14,9% (Similarweb). Test de CI gratis de 40 preguntas | **Alta**: español y audiencia argentina | Referente hispano de tests de inteligencia |
 
+Revisión 2026-11-30: Ratatype y 123test sin cambios de precio; el resto sin revisar esta semana.
+
 ## Candidatos (para próximas semanas)
 - typingclub.com: 4,99M visitas/mes; Premium individual US$78/año (terceros).
 - 10fastfingers.com: 5,6M visitas/mes, audiencia asiática (baja afinidad).
@@ -30,6 +32,8 @@ Tráfico: estimaciones de terceros (Semrush, salvo que se indique Similarweb), a
 
 - typequicker.com: certificado de velocidad gratis con link público y registro (observación directa 2026-10-07). Referencia para OP-002.
 - jobcannon.io (UK): certificado de velocidad gratis, firmado y verificable por link, prueba de 5 min (observación directa 2026-10-07). Referencia para OP-002.
+
+- Test My IQ (página de Meta): más de 30 anuncios activos en AR el 2026-11-30, "¡Haz el test y descúbrelo!". Seguir como anunciante, no como producto.
 
 ## Descartados
 - typelab.org: los resúmenes de búsqueda decían US$74K/mes; la fuente verificada (TrustMRR, Stripe) dice **US$10/mes**. Sin tracción.
