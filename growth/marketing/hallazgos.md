@@ -12,7 +12,7 @@
 | MK-008 | 2026-11-16 | Vuelven en 7 días 21% de los que tienen cuenta contra 2,4% de los invitados; el 94% nunca crea cuenta | investigar más (BL-020; coordinador 2026-11-23) | 23/11: cohorte del 2/11, 6 de 29 con cuenta vuelven contra 3 de 180 sin cuenta; PR #63 sin volumen para medir |
 | MK-009 | 2026-11-16 | Google `teclado` convierte a cuenta el 11,9% contra 2,4% de Meta `velocidad`; sin acceso a los costos de Google | backlog (BL-040, falta creativo y BL-039; coordinador 2026-11-23) | Semana del 2/11: `teclado` 26 cuentas de 214 (12%); Biblioteca AR "mecanografía": ningún curso competidor |
 | MK-010 | 2026-11-23 | Sin adquisición paga (Meta 0 desde el 27/10, Google ~0 desde el 9/11), la app tuvo 6 personas nuevas en la semana del 16/11; reactivar Meta con el conjunto de MK-007: A ARS 6.000 por día o B ARS 3.000 por día, 14 días | **próximo** (BL-039: el coordinador recomienda la opción B; decide Facundo) | 30/11: sin respuesta; sigue como MK-022 |
-| MK-022 | 2026-11-30 | Quinta semana sin adquisición (Meta 0 desde el 27/10, Google ~0 desde el 9/11): 6 personas nuevas y 1 practicante nuevo en la semana del 23/11; aprobar BL-039 opción B (ARS 3.000 por día, 14 días, ~ARS 42.000) | aplicar ya (pendiente de aprobación de Facundo) | — |
+| MK-022 | 2026-11-30 | Quinta semana sin adquisición (Meta 0 desde el 27/10, Google ~0 desde el 9/11): 6 personas nuevas y 1 practicante nuevo en la semana del 23/11; aprobar BL-039 opción B (ARS 3.000 por día, 14 días, ~ARS 42.000) | **próximo** (BL-039, decisión 1 del coordinador 2026-11-30; decide Facundo) | — |
 
 No vuelvas a proponer un hallazgo descartado salvo que haya evidencia nueva y fuerte; si es así, decilo explícitamente.
 

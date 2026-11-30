@@ -24,7 +24,7 @@ Los informes del 12/10, 2/11 y 9/11 usaron OP-005 a OP-008 para oportunidades di
 | OP-009 (2/11: OP-005; en la memoria del coordinador: OP-007) | 2026-11-02 | Percentil real entre jugadores en el resultado, con botón de desafío | backlog (BL-028) | — |
 | OP-010 (2/11: OP-006; en la memoria del coordinador: OP-008) | 2026-11-02 | Gancho local "argentino promedio" en el anuncio iq | **descartada** 2026-11-02 (BL-029) | — |
 | OP-011 (9/11: OP-005) | 2026-11-09 | Oferta suave (no bloqueante) al terminar la práctica | unificada con BL-026 | — |
-| OP-014 (30/11: OP-005) | 2026-11-30 | Recuperar el tráfico pago y medir su costo antes de cualquier idea nueva (sin pauta desde el 9-nov) | investigar más | — |
-| OP-015 (30/11: OP-006) | 2026-11-30 | Páginas de búsqueda en español para "test psicotécnico" y "test de velocidad para el trabajo" | investigar más (falta Search Console) | — |
+| OP-014 (30/11: OP-005) | 2026-11-30 | Recuperar el tráfico pago y medir su costo antes de cualquier idea nueva (sin pauta desde el 9-nov) | unificada con BL-039 (**próximo**, decisión de Facundo; coordinador 2026-11-30) | — |
+| OP-015 (30/11: OP-006) | 2026-11-30 | Páginas de búsqueda en español para "test psicotécnico" y "test de velocidad para el trabajo" | unificada con BL-043 (paso 1 **próximo**: sitemap, robots y Search Console; coordinador 2026-11-30) | — |
 
 Detalle de OP-014 y OP-015 en `informes/2026-11-30.md` (allí figuran como OP-005 y OP-006).
