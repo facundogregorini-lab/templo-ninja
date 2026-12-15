@@ -5,8 +5,9 @@
 // - Each browser keeps its variant in the tn_home cookie (90 days): every visit, the return from Mercado Pago
 //   (/?aporte=ok) and the links back to "/" show it the same home. analytics.js reads the cookie and reports the
 //   exposure to PostHog (experiment "home-nueva").
-// - Robots (Google, Meta's crawler and ad review, link previews) always get the current home and no cookie: the
-//   new one is noindex, and they are not people.
+// - Robots (Google, Meta's crawler and ad review, link previews) get the current home and no cookie while the test
+//   runs: they are not people. With AB_HOME_FORCE they get the forced home too (nueva.html is indexable, with its
+//   canonical on "/").
 // - AB_HOME_NUEVA_SHARE (Vercel environment variable, 0 to 1) is the share of new visitors sent to the new home.
 //   Unset or 0: the test is off, everyone gets the current home and no cookie is written, so nobody is assigned
 //   before the launch. 0.5 starts it. Changing it needs a redeploy; people already assigned keep their variant.

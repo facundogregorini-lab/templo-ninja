@@ -23,7 +23,7 @@ const check = (name, ok) => { assert.ok(ok, name); console.log('PASS', name); };
   const current = (p, sel = '.nv-links') => p.evaluate(sel => document.querySelector(`${sel} [aria-current]`)?.dataset.go, sel);
   try {
     const p = await open();
-    check('/nueva is not indexed', await p.getAttribute('meta[name="robots"]', 'content') === 'noindex, nofollow');
+    check('/nueva points search engines to the home', await p.getAttribute('link[rel="canonical"]', 'href') === 'https://www.temploninja.com/' && !(await p.$('meta[name="robots"]')));
     check('Page IDs are unique', await p.evaluate(() => { const ids = [...document.querySelectorAll('[id]')].map(e => e.id); return new Set(ids).size === ids.length; }));
     check('Home shows the two entries and live rankings, with focused screens hidden', await visible(p, '#heroTitle') && await visible(p, '#continue') && await visible(p, '#homeTypingRank') && !(await visible(p, '#path')) && !(await visible(p, '#cogPath')));
     check('Challenges are inside Mente and Dojo inside Profile', await p.evaluate(() => !!document.querySelector('[data-view-of=mente] [data-view-of=desafios]') && !!document.querySelector('[data-profile-panel=dojo] #midojo') && !document.querySelector('.nv-links [data-go=dojo]')));
